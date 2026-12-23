@@ -1,0 +1,8 @@
+{
+  "name": "saved-search-fullstack-starter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": { "test": "node test/given.test.js", "verify": "node scripts/verify.js" },
+  "engines": { "node": ">=18" }
+}
